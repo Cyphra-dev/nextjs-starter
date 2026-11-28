@@ -1,10 +1,8 @@
 allowBuilds:
   sharp: false
   unrs-resolver: false
+# Temporary: lets pnpm install Cyphra 0.32.0 before it passes minimumReleaseAge.
+# Can be removed after 2026-11-29 14:30 UTC.
 minimumReleaseAgeExclude:
-  - '@cyphra/migrator@0.3.0'
-  - '@cyphra/query@0.3.0'
-  - '@cyphra/runtime@0.3.0'
-  - '@cyphra/schema@0.3.0'
-  - cyphra@0.3.0
-  - '@cyphra/cli@0.3.0'
+  - cyphra
+  - '@cyphra/*'
